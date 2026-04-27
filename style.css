@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+main,
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: ;
+    padding: top 50px; ;
+    padding: bottom 50px; ;
+    padding-left: 20px;
+    padding: right 20px;;
+
+}
+.facebook-logo{
+    width:80px ;
+    height:70px ;
+    position: absolute;
+    left:100px ;
+
+}
+
+.facebook-img {
+    width: 700px;
+    height: 600px;
+}
+
+.h2 {
+    color: #0064e0;
+}
+
+.container1 {
+    height: 100%;
+    width: 100%;
+    border: 1px solid #ddd;
+}
+
+.container2{
+    height: 100%;
+    width: 100%;
+    border: 1px solid #ddd;
+}
+
+form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 200px;
+    min-width: 200px;
+}
+
